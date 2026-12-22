@@ -70,7 +70,7 @@ The demonstration allows users to investigate:
 - Missing-modality conditions.
 - Predictive uncertainty and multimodal fusion behavior.
 
-A demonstration video is available in the `demo` folder.
+https://github.com/user-attachments/assets/59347fe1-8acb-4596-80b7-3ba5c5a3487a
 
 **Note:** The demonstration uses prepared test samples and simulated input faults. It does not receive live measurements from physical gas sensors.
 

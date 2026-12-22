@@ -11,7 +11,7 @@ The system uses two separate deep-learning models:
 Monte Carlo Dropout is used to estimate predictive uncertainty. These uncertainty estimates are investigated through different fusion strategies, including predictive entropy, mutual information, and predictive variance.
 
 ## Dataset
-
+* **Source Dataset:** Multimodal Gas Detection Dataset ([Mendeley Data / Narkhede et al., 2021](https://doi.org/10.3390/asi4010003))
 The dataset contains 6,400 paired samples belonging to four classes:
 
 - NoGas

@@ -75,9 +75,10 @@ https://github.com/user-attachments/assets/59347fe1-8acb-4596-80b7-3ba5c5a3487a
 **Note:** The demonstration uses prepared test samples and simulated input faults. It does not receive live measurements from physical gas sensors.
 
 ## How to Run
+pip install -r requirements.txt
 
 The main implementation is provided as a Jupyter Notebook.
-pip install -r requirements.txt
+
 1. Download or clone this repository.
 2. Open `YZM5110_Practical_Project.ipynb` in Google Colab.
 3. Connect Google Drive.

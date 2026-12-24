@@ -119,6 +119,24 @@ Therefore, this project should be considered an academic research prototype rath
 - Gradio
 - Google Colab
 
+## References and Attribution
+
+Narkhede, P., Walambe, R., Mandaokar, S.,
+Chandel, P., Kotecha, K., and Ghinea, G. (2021).
+
+Gas Detection and Identification Using Multimodal
+Artificial Intelligence Based Sensor Fusion.
+
+Applied System Innovation, 4(1), 3.
+
+https://doi.org/10.3390/asi4010003
+
+This project examines the multimodal gas
+classification approach from a different
+perspective, focusing on uncertainty estimation,
+fusion strategies, calibration, and robustness
+evaluation.
+
 ## Author
 
 **Muhammet Özcan**  

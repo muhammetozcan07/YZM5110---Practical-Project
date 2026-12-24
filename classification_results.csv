@@ -1,0 +1,5 @@
+Model,Accuracy,Macro_F1
+Sensor Only,0.8945,0.8943
+Thermal Only,0.9000,0.8985
+Equal Average Fusion,0.9383,0.9375
+Entropy-Aware Fusion,0.9375,0.9368
